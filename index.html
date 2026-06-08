@@ -4,105 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simulador Agrinho 2026 - Morango Sustentável</title>
-    <style>
-        /* Estilização Geral do Site */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f9f4;
-            color: #333;
-            margin: 0;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Simulador Agrinho 2026</h1>
+        <p>Escolha decisões sustentáveis para o seu morango crescer saudável.</p>
+    </header>
 
-        header {
-            text-align: center;
-            background-color: #2e7d32;
-            color: white;
-            padding: 20px;
-            border-radius: 8px;
-            width: 100%;
-            max-width: 800px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
+    <main class="container">
+        <div class="status-container">
+            <div class="status-bar">
+                <label>Saúde</label>
+                <div class="bar-bg">
+                    <div id="saude-fill" class="bar-fill"></div>
+                </div>
+                <span id="saude-value" class="status-text">60%</span>
+            </div>
+            <div class="status-bar">
+                <label>Sustentabilidade</label>
+                <div class="bar-bg">
+                    <div id="sustentabilidade-fill" class="bar-fill"></div>
+                </div>
+                <span id="sustentabilidade-value" class="status-text">60%</span>
+            </div>
+        </div>
 
-        h1 { margin: 0; font-size: 24px; }
-        p.sub { margin: 5px 0 0 0; font-size: 14px; opacity: 0.9; }
+        <div id="cenario" class="cenario-box">
+            Bem-vindo ao Simulador Agrinho 2026! Decida como cuidar da plantação de morango e descubra o impacto das suas escolhas.
+        </div>
 
-        /* Painel do Simulador */
-        .container {
-            background-color: white;
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 20px;
-            width: 100%;
-            max-width: 800px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            box-sizing: border-box;
-        }
+        <div class="botoes-container">
+            <button id="btn1" type="button"></button>
+            <button id="btn2" type="button"></button>
+            <button id="btn3" type="button"></button>
+        </div>
 
-        /* Status (Barras de Pontos) */
-        .status-painel {
-            display: flex;
-            justify-content: space-around;
-            background-color: #e8f5e9;
-            padding: 15px;
-            border-radius: 6px;
-            margin-bottom: 20px;
-            font-weight: bold;
-        }
+        <div id="resultado" class="resultado-box">
+            Use as opções acima para iniciar a primeira rodada.
+        </div>
 
-        .status-item {
-            text-align: center;
-        }
+        <div class="rodada-box">
+            <span>Rodada <strong id="rodada-num">1</strong> de <strong id="rodada-max">5</strong></span>
+        </div>
 
-        .status-valor {
-            font-size: 20px;
-            color: #2e7d32;
-        }
+        <button id="restartBtn" class="restart-button" type="button">Reiniciar simulação</button>
+    </main>
 
-        /* Área do Cenário e Decisões */
-        .cenario-box {
-            background-color: #fff3e0;
-            border-left: 5px solid #ffb74d;
-            padding: 15px;
-            border-radius: 4px;
-            margin-bottom: 20px;
-            min-height: 80px;
-        }
-
-        .botoes-container {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        button {
-            background-color: #4caf50;
-            color: white;
-            border: none;
-            padding: 12px;
-            border-radius: 4px;
-            font-size: 16px;
-            cursor: pointer;
-            transition: background 0.2s;
-            text-align: left;
-        }
-
-        button:hover {
-            background-color: #388e3c;
-        }
-
-        button:disabled {
-            background-color: #ccc;
-            cursor: not-allowed;
-        }
-
-        /* Mensagem de Feedback */
-        .resultado-box {
-            margin-top: 20px;
-            padding: 15px;
-            background-color: #e3f2fd;
-            border-radius: 4px;
+    <script src="scrip.js" defer></script>
+</body>
+</html>
